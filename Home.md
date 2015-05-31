@@ -1,4 +1,4 @@
-# Welcome to the Kitchen-WebService-OAMK wiki!
+# Welcome to the Smart Kitchen WebService wiki!
 In this wiki I will explain all the problems that I have and how to setup a Server with Web API 2.
 
 ## Who am I?
