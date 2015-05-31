@@ -6,7 +6,7 @@
 * [IIS 405](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/IIS-405)
 * [SQL Server Management Studio](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/SQL-Server-Management-Studio)
 
-**Entity Framework**
+**Web API 2 and Entity Framework**
 * [Model First Setup](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Model-First)
 * [Custom HTTP Methods](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Custom-HTTP-Methods)
 * [Error: MapRequestHandler](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/MapRequestHandler)
