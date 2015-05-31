@@ -11,4 +11,4 @@ If you have any question feel free to contact me!
 ## Get started!
 
 First you'll need a Windows Server 2012 R2 or higher. You can run this localy (at home or in office) or in the cloud. I hosted it in the cloud from [Strato](http://strato.de) a german company that is specialized in Web, Cloud, Hosting etc.
-Read more on the [install server]() page.
+Read more on the [install server](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Server-Configuration) page.
