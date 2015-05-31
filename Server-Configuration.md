@@ -51,4 +51,4 @@ Click on add.
 ![](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/blob/master/Documentation/wiki/server-configuration/sc_6.png)
 
 Chose a port you want for the localhost and click Ok<br />
-Now you can navigate with the browser on your server to http://localhost:84
+Now you can navigate with the browser on your server to [http://localhost:84]()
