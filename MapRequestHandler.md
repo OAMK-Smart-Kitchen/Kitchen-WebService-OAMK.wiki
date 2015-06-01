@@ -10,7 +10,7 @@ http://forums.iis.net/t/1178445.aspx?HTTP+Error+404+0+Not+Found+MapRequestHandle
 http://stackoverflow.com/questions/5677099/routing-http-error-404-0-0x80070002 <br />
 Just found that lines below must be added to web.config file, now everything works fine on Prod server too.
 
-```
+```cs
   <system.webServer>
     <modules runAllManagedModulesForAllRequests="true" >
       <remove name="UrlRoutingModule"/>    
@@ -23,7 +23,7 @@ Source: http://stackoverflow.com/questions/5677099/routing-http-error-404-0-0x80
 ##CORS
 The second problem was that I only could have **one CORS Attribute at the same time**.
 
-```
+```cs
 var corsAttr = new EnableCorsAttribute("http://app.verhofstadt.eu", "*", "*");
 config.EnableCors(corsAttr);
 ```
