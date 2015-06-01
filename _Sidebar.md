@@ -1,5 +1,6 @@
 **Get Started**
 * [The Project](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Welcome-to-the-Smart-Kitchen-WebService-wiki!)
+* [Useful links](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Useful-Links)
 
 **Server-Side**
 * [Server Configurations](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Server-Configuration)
