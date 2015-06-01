@@ -11,11 +11,11 @@ http://stackoverflow.com/questions/5677099/routing-http-error-404-0-0x80070002 <
 Just found that lines below must be added to web.config file, now everything works fine on Prod server too.
 
 ```cs
-  <system.webServer>
-    <modules runAllManagedModulesForAllRequests="true" >
-      <remove name="UrlRoutingModule"/>    
-    </modules>
-  </system.webServer>
+<system.webServer>
+  <modules runAllManagedModulesForAllRequests="true" >
+    <remove name="UrlRoutingModule"/>    
+  </modules>
+</system.webServer>
 ```
 
 Source: http://stackoverflow.com/questions/5677099/routing-http-error-404-0-0x80070002
