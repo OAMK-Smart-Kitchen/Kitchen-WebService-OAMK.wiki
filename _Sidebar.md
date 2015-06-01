@@ -10,3 +10,4 @@
 * [Model First Setup](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Model-First)
 * [Custom HTTP Methods](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Custom-HTTP-Methods)
 * [Error: MapRequestHandler](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/MapRequestHandler)
+* [Create Actions for API](https://github.com/OAMK-Smart-Kitchen/Kitchen-WebService-OAMK/wiki/Create-Actions-for-API)
